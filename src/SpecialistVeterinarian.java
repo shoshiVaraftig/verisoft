@@ -11,7 +11,7 @@ public SpecialistVeterinarian(String specialty, String name) {
     }
 
     public String examinePet(Pet pet){
-        return "The specialized veterinarian " + this.name + " is performing a " + this.specialty + " examination on " + pet.getName() + ".";
+        return "Specialized examination (" + this.specialty + "): " + this.name + " performs a detailed check-up on " + pet.getName() + " for its " + this.specialty + ".";
     }
 
 }

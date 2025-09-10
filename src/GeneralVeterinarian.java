@@ -7,6 +7,6 @@ public class GeneralVeterinarian implements Veterinarian {
         return this.name;
     }
 public String examinePet(Pet pet) {
-    return "Dr. " + this.name + " is performing a general checkup on " + pet.getName() + ".";
+    return "General examination: " + this.name + " observes " + pet.getName() + ", hears " + pet.makeSound() + ", and notes it eats " + pet.eat() + ".";
 };
 }
